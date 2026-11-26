@@ -1,0 +1,601 @@
+listing_id,title,category,condition,price,listed_date,status,seller,sale_date,sale_price
+1,Wireless Mouse,Electronics,Good,310,2026-06-22,Sold,Meera,2026-07-09,310
+2,Study Table Lamp,Hostel Items,New,310,2026-08-03,Available,Kavya,,
+3,Discrete Mathematics,Textbooks,Good,260,2026-07-09,Sold,Arjun,2026-07-16,250
+4,Casio fx-82MS,Calculators,Good,320,2026-06-02,Available,Diya,,
+5,Power Bank 10000mAh,Electronics,Good,560,2026-07-16,Available,Meera,,
+6,Bucket and Mug Set,Hostel Items,Good,100,2026-06-27,Available,Neel,,
+7,Study Table Lamp,Hostel Items,Used,190,2026-08-22,Available,Ishaan,,
+8,Casio fx-82MS,Calculators,New,460,2026-10-14,Sold,Rohan,2026-10-28,440
+9,Casio fx-82MS,Calculators,Used,230,2026-05-30,Available,Sana,,
+10,Casio fx-82MS,Calculators,New,530,2026-11-19,Sold,Arjun,2026-11-24,530
+11,Bucket and Mug Set,Hostel Items,Good,100,2026-11-12,Available,Sana,,
+12,Hero Sprint Cycle,Cycles,New,4690,2026-07-15,Available,Aarav,,
+13,Wireless Mouse,Electronics,New,400,2026-08-02,Sold,Diya,2026-08-05,370
+14,Hercules Roadeo,Cycles,New,4290,2026-10-27,Available,Aarav,,
+15,Bucket and Mug Set,Hostel Items,New,120,2026-07-11,Sold,Aarav,2026-07-22,110
+16,Wireless Mouse,Electronics,Used,210,2026-09-05,Sold,Aarav,2026-09-19,210
+17,Hercules Roadeo,Cycles,Good,3390,2026-10-14,Sold,Meera,2026-10-18,3240
+18,Cloth Drying Stand,Hostel Items,New,330,2026-08-17,Sold,Neel,2026-08-23,310
+19,Study Table Lamp,Hostel Items,Good,210,2026-07-26,Available,Neel,,
+20,Casio fx-991EX,Calculators,Good,480,2026-06-12,Available,Kavya,,
+21,Casio fx-991EX,Calculators,New,940,2026-07-31,Sold,Vihaan,2026-08-18,930
+22,Electric Kettle,Hostel Items,New,460,2026-09-08,Sold,Vihaan,2026-09-16,430
+23,Wireless Mouse,Electronics,Used,180,2026-09-21,Sold,Kavya,2026-10-03,170
+24,Casio fx-991EX,Calculators,Good,490,2026-06-14,Sold,Meera,2026-07-02,460
+25,Electric Kettle,Hostel Items,New,570,2026-10-14,Available,Rohan,,
+26,Computer Networks,Textbooks,New,510,2026-10-29,Available,Diya,,
+27,Casio fx-991EX,Calculators,New,740,2026-08-23,Available,Kavya,,
+28,Computer Networks,Textbooks,Used,160,2026-08-30,Available,Vihaan,,
+29,Electric Kettle,Hostel Items,New,570,2026-08-23,Sold,Priya,2026-08-27,550
+30,Hero Sprint Cycle,Cycles,Used,2000,2026-10-11,Available,Neel,,
+31,Casio fx-82MS,Calculators,New,490,2026-05-28,Available,Diya,,
+32,Cloth Drying Stand,Hostel Items,Good,210,2026-06-20,Available,Diya,,
+33,Casio fx-82MS,Calculators,Used,190,2026-07-18,Sold,Priya,2026-08-05,180
+34,Casio fx-991EX,Calculators,Used,320,2026-09-22,Available,Neel,,
+35,Hero Sprint Cycle,Cycles,Used,1550,2026-08-08,Available,Aarav,,
+36,Hercules Roadeo,Cycles,Good,3420,2026-09-07,Sold,Aarav,2026-09-10,3330
+37,Computer Networks,Textbooks,New,380,2026-06-04,Available,Kavya,,
+38,Casio fx-82MS,Calculators,New,390,2026-10-16,Sold,Meera,2026-11-02,370
+39,Database Management Systems,Textbooks,Used,210,2026-05-28,Available,Diya,,
+40,Power Bank 10000mAh,Electronics,Used,430,2026-10-05,Sold,Vihaan,2026-10-14,420
+41,Database Management Systems,Textbooks,Good,320,2026-11-03,Available,Vihaan,,
+42,Computer Networks,Textbooks,Used,190,2026-06-09,Available,Neel,,
+43,Casio fx-82MS,Calculators,Good,320,2026-09-25,Sold,Rohan,2026-10-06,300
+44,Casio fx-991EX,Calculators,New,780,2026-10-10,Sold,Rohan,2026-10-27,730
+45,Data Structures in C,Textbooks,Good,240,2026-06-22,Available,Aditi,,
+46,Hero Sprint Cycle,Cycles,New,3610,2026-07-19,Available,Aarav,,
+47,Hercules Roadeo,Cycles,Used,2230,2026-07-09,Available,Vihaan,,
+48,Study Table Lamp,Hostel Items,New,390,2026-09-04,Sold,Neel,2026-09-09,360
+49,Casio fx-991EX,Calculators,New,900,2026-06-22,Sold,Priya,2026-07-10,850
+50,Casio fx-991EX,Calculators,New,890,2026-07-09,Sold,Vihaan,2026-07-19,840
+51,Operating System Concepts,Textbooks,Used,240,2026-09-02,Available,Kavya,,
+52,Operating System Concepts,Textbooks,New,490,2026-07-23,Available,Diya,,
+53,Casio fx-991EX,Calculators,Good,470,2026-11-18,Sold,Neel,2026-11-24,450
+54,Earphones,Electronics,Good,380,2026-08-27,Sold,Vihaan,2026-09-13,350
+55,Casio fx-991EX,Calculators,Good,600,2026-11-18,Sold,Aarav,2026-11-24,600
+56,Statistics for Data Science,Textbooks,Good,210,2026-06-11,Sold,Aarav,2026-06-17,210
+57,Electric Kettle,Hostel Items,Good,420,2026-11-15,Sold,Sana,2026-11-24,400
+58,Hercules Roadeo,Cycles,Good,3230,2026-07-08,Sold,Priya,2026-07-11,3200
+59,Computer Networks,Textbooks,Used,180,2026-05-30,Available,Priya,,
+60,Hero Sprint Cycle,Cycles,Good,2260,2026-08-24,Available,Neel,,
+61,Casio fx-991EX,Calculators,Good,510,2026-09-09,Available,Rohan,,
+62,Hero Sprint Cycle,Cycles,Used,1920,2026-11-19,Sold,Ishaan,2026-11-24,1770
+63,Python Programming,Textbooks,New,460,2026-06-08,Sold,Arjun,2026-06-16,450
+64,Software Engineering,Textbooks,Good,390,2026-09-24,Sold,Sana,2026-10-06,380
+65,Electric Kettle,Hostel Items,New,550,2026-09-03,Available,Aarav,,
+66,Earphones,Electronics,Good,350,2026-11-16,Sold,Diya,2026-11-24,330
+67,Hercules Roadeo,Cycles,New,4880,2026-06-24,Available,Priya,,
+68,Hero Sprint Cycle,Cycles,New,4070,2026-05-28,Available,Vihaan,,
+69,Casio fx-82MS,Calculators,Used,220,2026-08-27,Available,Diya,,
+70,Power Bank 10000mAh,Electronics,Used,380,2026-05-28,Available,Aarav,,
+71,Wireless Mouse,Electronics,New,420,2026-07-09,Available,Aarav,,
+72,Power Bank 10000mAh,Electronics,New,1050,2026-07-03,Available,Neel,,
+73,Electric Kettle,Hostel Items,New,550,2026-09-21,Available,Aarav,,
+74,Statistics for Data Science,Textbooks,Used,160,2026-09-02,Sold,Meera,2026-09-14,160
+75,Hercules Roadeo,Cycles,Used,1990,2026-07-24,Available,Rohan,,
+76,Casio fx-82MS,Calculators,New,510,2026-08-30,Available,Rohan,,
+77,Casio fx-82MS,Calculators,Used,210,2026-10-26,Available,Neel,,
+78,Casio fx-82MS,Calculators,Good,310,2026-09-03,Sold,Aarav,2026-09-17,300
+79,Study Table Lamp,Hostel Items,New,310,2026-08-23,Sold,Ishaan,2026-09-07,290
+80,Hercules Roadeo,Cycles,Used,1940,2026-07-22,Sold,Priya,2026-07-25,1940
+81,Power Bank 10000mAh,Electronics,New,840,2026-09-15,Sold,Diya,2026-09-21,800
+82,Hero Sprint Cycle,Cycles,Used,1540,2026-09-11,Sold,Neel,2026-09-24,1440
+83,Python Programming,Textbooks,Good,230,2026-09-24,Available,Priya,,
+84,Wireless Mouse,Electronics,Used,220,2026-06-03,Sold,Aditi,2026-06-04,220
+85,Computer Networks,Textbooks,New,360,2026-07-31,Available,Aditi,,
+86,Hero Sprint Cycle,Cycles,Good,2860,2026-11-13,Available,Vihaan,,
+87,Casio fx-82MS,Calculators,Good,320,2026-08-24,Available,Vihaan,,
+88,Cloth Drying Stand,Hostel Items,Good,190,2026-06-05,Sold,Diya,2026-06-11,180
+89,Wireless Mouse,Electronics,New,510,2026-11-13,Available,Diya,,
+90,Earphones,Electronics,Used,220,2026-09-10,Available,Meera,,
+91,Hercules Roadeo,Cycles,Good,3560,2026-06-10,Sold,Diya,2026-06-15,3390
+92,Casio fx-82MS,Calculators,Good,300,2026-06-17,Available,Priya,,
+93,Electric Kettle,Hostel Items,New,460,2026-11-21,Available,Sana,,
+94,Hercules Roadeo,Cycles,Used,1970,2026-09-29,Sold,Diya,2026-10-07,1950
+95,Casio fx-991EX,Calculators,Good,590,2026-06-16,Available,Meera,,
+96,Hero Sprint Cycle,Cycles,Good,2310,2026-08-11,Available,Aarav,,
+97,Hero Sprint Cycle,Cycles,Good,2530,2026-05-30,Sold,Rohan,2026-06-01,2390
+98,Earphones,Electronics,Used,220,2026-08-14,Available,Meera,,
+99,Power Bank 10000mAh,Electronics,Good,530,2026-11-01,Sold,Diya,2026-11-18,510
+100,Bucket and Mug Set,Hostel Items,New,120,2026-06-05,Available,Rohan,,
+101,Earphones,Electronics,Used,240,2026-09-25,Available,Ishaan,,
+102,Discrete Mathematics,Textbooks,Good,230,2026-08-03,Sold,Arjun,2026-08-10,210
+103,Hercules Roadeo,Cycles,Used,2320,2026-11-22,Available,Aarav,,
+104,Casio fx-82MS,Calculators,Good,290,2026-11-23,Sold,Vihaan,2026-11-24,270
+105,Bucket and Mug Set,Hostel Items,New,110,2026-10-21,Available,Aditi,,
+106,Operating System Concepts,Textbooks,New,400,2026-10-29,Available,Rohan,,
+107,Casio fx-991EX,Calculators,New,870,2026-07-03,Available,Priya,,
+108,Hercules Roadeo,Cycles,Used,2360,2026-05-28,Available,Aditi,,
+109,Hercules Roadeo,Cycles,New,5030,2026-09-14,Sold,Kavya,2026-09-29,4770
+110,Earphones,Electronics,New,540,2026-07-26,Available,Aditi,,
+111,Earphones,Electronics,Good,420,2026-06-03,Available,Diya,,
+112,Electric Kettle,Hostel Items,New,460,2026-09-17,Available,Aarav,,
+113,Software Engineering,Textbooks,Used,210,2026-07-08,Sold,Ishaan,2026-07-18,210
+114,Wireless Mouse,Electronics,Good,250,2026-08-20,Available,Sana,,
+115,Casio fx-991EX,Calculators,Good,450,2026-08-28,Available,Neel,,
+116,Data Structures in C,Textbooks,Used,160,2026-08-02,Available,Priya,,
+117,Operating System Concepts,Textbooks,Used,210,2026-11-12,Available,Ishaan,,
+118,Statistics for Data Science,Textbooks,Good,210,2026-06-20,Available,Arjun,,
+119,Study Table Lamp,Hostel Items,Good,270,2026-11-07,Sold,Aarav,2026-11-16,260
+120,Earphones,Electronics,Good,420,2026-08-10,Sold,Ishaan,2026-08-12,410
+121,Wireless Mouse,Electronics,New,440,2026-07-11,Available,Kavya,,
+122,Study Table Lamp,Hostel Items,Used,180,2026-05-28,Available,Aarav,,
+123,Power Bank 10000mAh,Electronics,Used,460,2026-06-14,Sold,Kavya,2026-06-24,450
+124,Wireless Mouse,Electronics,Good,310,2026-10-03,Available,Aditi,,
+125,Database Management Systems,Textbooks,Good,340,2026-09-20,Available,Ishaan,,
+126,Casio fx-991EX,Calculators,Used,340,2026-06-14,Available,Aarav,,
+127,Bucket and Mug Set,Hostel Items,Used,60,2026-10-22,Available,Diya,,
+128,Casio fx-991EX,Calculators,New,710,2026-09-29,Available,Aditi,,
+129,Casio fx-991EX,Calculators,New,940,2026-09-09,Available,Meera,,
+130,Cloth Drying Stand,Hostel Items,New,310,2026-07-13,Sold,Diya,2026-07-17,310
+131,Casio fx-991EX,Calculators,Good,560,2026-10-23,Available,Vihaan,,
+132,Hercules Roadeo,Cycles,New,4150,2026-07-18,Available,Aditi,,
+133,Data Structures in C,Textbooks,Used,150,2026-06-07,Sold,Arjun,2026-06-08,140
+134,Data Structures in C,Textbooks,New,330,2026-08-20,Available,Rohan,,
+135,Casio fx-82MS,Calculators,New,430,2026-06-10,Sold,Vihaan,2026-06-24,410
+136,Power Bank 10000mAh,Electronics,Good,560,2026-06-27,Available,Arjun,,
+137,Hercules Roadeo,Cycles,Good,3100,2026-08-25,Sold,Arjun,2026-09-10,3090
+138,Hercules Roadeo,Cycles,Good,3570,2026-09-03,Sold,Aditi,2026-09-13,3510
+139,Hercules Roadeo,Cycles,Used,1850,2026-11-05,Available,Vihaan,,
+140,Hero Sprint Cycle,Cycles,Used,1660,2026-06-11,Available,Rohan,,
+141,Earphones,Electronics,New,500,2026-09-18,Sold,Arjun,2026-10-04,480
+142,Bucket and Mug Set,Hostel Items,Good,90,2026-06-03,Sold,Aarav,2026-06-18,90
+143,Hercules Roadeo,Cycles,Good,3160,2026-08-03,Sold,Kavya,2026-08-21,3080
+144,Earphones,Electronics,Used,260,2026-11-05,Sold,Aditi,2026-11-14,250
+145,Study Table Lamp,Hostel Items,Good,240,2026-10-01,Available,Sana,,
+146,Wireless Mouse,Electronics,Good,270,2026-10-30,Available,Aditi,,
+147,Casio fx-82MS,Calculators,New,450,2026-10-04,Sold,Vihaan,2026-10-07,440
+148,Hero Sprint Cycle,Cycles,Used,1790,2026-06-28,Available,Rohan,,
+149,Casio fx-991EX,Calculators,Good,480,2026-11-23,Sold,Aditi,2026-11-24,460
+150,Power Bank 10000mAh,Electronics,New,940,2026-07-24,Available,Rohan,,
+151,Data Structures in C,Textbooks,Good,230,2026-07-03,Available,Priya,,
+152,Statistics for Data Science,Textbooks,Good,250,2026-06-08,Available,Rohan,,
+153,Casio fx-82MS,Calculators,New,480,2026-08-08,Sold,Meera,2026-08-26,450
+154,Hercules Roadeo,Cycles,Used,2380,2026-10-22,Available,Vihaan,,
+155,Hercules Roadeo,Cycles,Used,2340,2026-06-06,Sold,Aditi,2026-06-21,2270
+156,Earphones,Electronics,Used,230,2026-10-06,Available,Sana,,
+157,Wireless Mouse,Electronics,Good,350,2026-10-09,Sold,Meera,2026-10-12,330
+158,Bucket and Mug Set,Hostel Items,Used,60,2026-06-30,Available,Aarav,,
+159,Wireless Mouse,Electronics,Good,300,2026-06-17,Sold,Priya,2026-06-23,280
+160,Casio fx-991EX,Calculators,Used,370,2026-09-29,Sold,Kavya,2026-10-17,350
+161,Operating System Concepts,Textbooks,Good,310,2026-06-22,Available,Diya,,
+162,Earphones,Electronics,New,500,2026-10-03,Sold,Rohan,2026-10-06,480
+163,Software Engineering,Textbooks,Used,220,2026-09-06,Sold,Arjun,2026-09-12,210
+164,Casio fx-82MS,Calculators,Used,210,2026-09-01,Sold,Ishaan,2026-09-06,190
+165,Hercules Roadeo,Cycles,Good,3020,2026-07-09,Available,Kavya,,
+166,Database Management Systems,Textbooks,Used,210,2026-10-10,Sold,Kavya,2026-10-13,200
+167,Hero Sprint Cycle,Cycles,New,3790,2026-06-10,Available,Rohan,,
+168,Casio fx-991EX,Calculators,New,840,2026-08-29,Available,Aditi,,
+169,Hero Sprint Cycle,Cycles,Used,1610,2026-11-09,Sold,Arjun,2026-11-24,1550
+170,Hero Sprint Cycle,Cycles,New,3330,2026-06-22,Available,Diya,,
+171,Statistics for Data Science,Textbooks,Used,150,2026-10-12,Available,Diya,,
+172,Hero Sprint Cycle,Cycles,New,4770,2026-10-22,Sold,Sana,2026-11-04,4540
+173,Computer Networks,Textbooks,Good,320,2026-10-12,Available,Arjun,,
+174,Bucket and Mug Set,Hostel Items,New,150,2026-11-05,Available,Priya,,
+175,Hercules Roadeo,Cycles,Used,2220,2026-10-07,Available,Sana,,
+176,Study Table Lamp,Hostel Items,New,420,2026-06-23,Sold,Priya,2026-07-01,420
+177,Hero Sprint Cycle,Cycles,Used,2010,2026-06-12,Available,Rohan,,
+178,Computer Networks,Textbooks,Used,180,2026-07-05,Available,Aarav,,
+179,Hercules Roadeo,Cycles,Used,1900,2026-05-31,Sold,Aarav,2026-06-08,1780
+180,Casio fx-82MS,Calculators,New,380,2026-11-09,Sold,Rohan,2026-11-16,360
+181,Hero Sprint Cycle,Cycles,Used,2040,2026-10-29,Available,Ishaan,,
+182,Hercules Roadeo,Cycles,Good,3180,2026-11-20,Sold,Priya,2026-11-23,2930
+183,Earphones,Electronics,Good,310,2026-06-01,Sold,Vihaan,2026-06-19,290
+184,Casio fx-82MS,Calculators,Used,210,2026-06-19,Available,Arjun,,
+185,Hero Sprint Cycle,Cycles,New,4630,2026-10-02,Available,Diya,,
+186,Earphones,Electronics,New,560,2026-11-10,Available,Kavya,,
+187,Statistics for Data Science,Textbooks,Good,210,2026-08-20,Sold,Aditi,2026-09-03,200
+188,Casio fx-82MS,Calculators,New,480,2026-06-05,Available,Vihaan,,
+189,Hero Sprint Cycle,Cycles,New,3910,2026-08-18,Available,Priya,,
+190,Study Table Lamp,Hostel Items,Used,170,2026-09-13,Sold,Ishaan,2026-09-30,160
+191,Hercules Roadeo,Cycles,Used,1950,2026-11-12,Available,Priya,,
+192,Hercules Roadeo,Cycles,New,5380,2026-10-17,Sold,Neel,2026-10-24,5180
+193,Casio fx-991EX,Calculators,New,710,2026-09-01,Sold,Rohan,2026-09-14,660
+194,Wireless Mouse,Electronics,New,410,2026-07-26,Available,Meera,,
+195,Wireless Mouse,Electronics,Used,230,2026-07-23,Sold,Neel,2026-07-28,230
+196,Hero Sprint Cycle,Cycles,New,3930,2026-09-23,Available,Neel,,
+197,Electric Kettle,Hostel Items,Good,330,2026-08-14,Available,Neel,,
+198,Statistics for Data Science,Textbooks,Good,270,2026-11-07,Available,Kavya,,
+199,Earphones,Electronics,New,590,2026-07-30,Sold,Sana,2026-08-10,560
+200,Cloth Drying Stand,Hostel Items,Used,150,2026-06-09,Sold,Vihaan,2026-06-23,150
+201,Wireless Mouse,Electronics,Good,330,2026-08-31,Available,Sana,,
+202,Hero Sprint Cycle,Cycles,New,4630,2026-07-08,Sold,Ishaan,2026-07-19,4420
+203,Hercules Roadeo,Cycles,Good,3330,2026-10-14,Available,Neel,,
+204,Power Bank 10000mAh,Electronics,Used,360,2026-08-24,Available,Rohan,,
+205,Earphones,Electronics,New,600,2026-08-21,Available,Sana,,
+206,Casio fx-991EX,Calculators,New,910,2026-09-27,Sold,Aarav,2026-10-04,860
+207,Hero Sprint Cycle,Cycles,New,3810,2026-07-12,Available,Ishaan,,
+208,Operating System Concepts,Textbooks,New,400,2026-07-07,Available,Diya,,
+209,Cloth Drying Stand,Hostel Items,New,370,2026-08-09,Available,Neel,,
+210,Casio fx-991EX,Calculators,Used,360,2026-09-03,Available,Aarav,,
+211,Power Bank 10000mAh,Electronics,Used,450,2026-08-19,Sold,Aditi,2026-08-29,440
+212,Data Structures in C,Textbooks,New,310,2026-08-13,Sold,Aarav,2026-08-22,300
+213,Casio fx-991EX,Calculators,Good,600,2026-07-26,Available,Kavya,,
+214,Hero Sprint Cycle,Cycles,Good,2970,2026-08-17,Available,Priya,,
+215,Casio fx-82MS,Calculators,Good,280,2026-06-26,Available,Neel,,
+216,Power Bank 10000mAh,Electronics,Used,350,2026-08-22,Available,Aditi,,
+217,Study Table Lamp,Hostel Items,Used,190,2026-11-04,Available,Sana,,
+218,Study Table Lamp,Hostel Items,New,310,2026-08-06,Available,Priya,,
+219,Casio fx-991EX,Calculators,Good,580,2026-11-09,Sold,Vihaan,2026-11-24,530
+220,Casio fx-991EX,Calculators,Used,390,2026-09-20,Available,Neel,,
+221,Hercules Roadeo,Cycles,Used,2330,2026-07-11,Available,Diya,,
+222,Hercules Roadeo,Cycles,Good,3700,2026-05-31,Available,Diya,,
+223,Electric Kettle,Hostel Items,Good,340,2026-06-05,Sold,Neel,2026-06-16,320
+224,Wireless Mouse,Electronics,Good,340,2026-06-23,Available,Meera,,
+225,Hercules Roadeo,Cycles,New,4620,2026-07-23,Sold,Sana,2026-08-03,4310
+226,Statistics for Data Science,Textbooks,New,310,2026-07-13,Available,Aarav,,
+227,Casio fx-82MS,Calculators,Good,300,2026-10-19,Sold,Diya,2026-11-05,280
+228,Casio fx-991EX,Calculators,Used,320,2026-11-16,Sold,Priya,2026-11-24,310
+229,Power Bank 10000mAh,Electronics,New,950,2026-06-27,Sold,Meera,2026-07-05,950
+230,Earphones,Electronics,New,490,2026-08-10,Sold,Neel,2026-08-17,480
+231,Operating System Concepts,Textbooks,Good,280,2026-11-17,Available,Vihaan,,
+232,Power Bank 10000mAh,Electronics,New,970,2026-06-22,Sold,Aarav,2026-07-02,960
+233,Wireless Mouse,Electronics,Good,310,2026-10-28,Available,Diya,,
+234,Operating System Concepts,Textbooks,New,530,2026-11-06,Available,Rohan,,
+235,Casio fx-82MS,Calculators,Used,200,2026-09-11,Sold,Rohan,2026-09-17,200
+236,Power Bank 10000mAh,Electronics,Used,450,2026-11-12,Available,Neel,,
+237,Hercules Roadeo,Cycles,Used,2580,2026-09-21,Available,Vihaan,,
+238,Casio fx-991EX,Calculators,Used,320,2026-08-18,Sold,Rohan,2026-08-21,300
+239,Software Engineering,Textbooks,Good,380,2026-09-30,Sold,Neel,2026-10-09,360
+240,Hero Sprint Cycle,Cycles,New,4420,2026-06-25,Available,Sana,,
+241,Cloth Drying Stand,Hostel Items,Used,130,2026-06-28,Available,Vihaan,,
+242,Casio fx-991EX,Calculators,Used,320,2026-09-25,Available,Aditi,,
+243,Cloth Drying Stand,Hostel Items,New,290,2026-06-25,Available,Aarav,,
+244,Casio fx-82MS,Calculators,New,430,2026-06-07,Sold,Rohan,2026-06-23,400
+245,Earphones,Electronics,Good,400,2026-09-05,Available,Sana,,
+246,Operating System Concepts,Textbooks,Good,340,2026-09-25,Sold,Rohan,2026-10-09,330
+247,Power Bank 10000mAh,Electronics,Good,600,2026-10-05,Sold,Ishaan,2026-10-07,590
+248,Hercules Roadeo,Cycles,Used,1830,2026-06-12,Available,Priya,,
+249,Hero Sprint Cycle,Cycles,Good,2720,2026-07-10,Available,Kavya,,
+250,Data Structures in C,Textbooks,Good,250,2026-06-30,Available,Diya,,
+251,Hero Sprint Cycle,Cycles,New,3930,2026-08-24,Sold,Kavya,2026-08-30,3640
+252,Study Table Lamp,Hostel Items,Good,260,2026-06-08,Sold,Vihaan,2026-06-20,240
+253,Study Table Lamp,Hostel Items,Good,260,2026-11-15,Sold,Kavya,2026-11-24,240
+254,Statistics for Data Science,Textbooks,New,390,2026-06-22,Sold,Arjun,2026-07-06,370
+255,Database Management Systems,Textbooks,Good,320,2026-06-22,Available,Aditi,,
+256,Hero Sprint Cycle,Cycles,Good,2260,2026-06-10,Sold,Vihaan,2026-06-13,2160
+257,Hercules Roadeo,Cycles,Good,2910,2026-08-24,Sold,Meera,2026-08-31,2840
+258,Power Bank 10000mAh,Electronics,Used,380,2026-06-23,Sold,Vihaan,2026-06-30,370
+259,Hero Sprint Cycle,Cycles,New,4660,2026-06-11,Available,Aarav,,
+260,Earphones,Electronics,New,620,2026-10-19,Sold,Meera,2026-10-31,610
+261,Bucket and Mug Set,Hostel Items,Used,50,2026-06-01,Available,Ishaan,,
+262,Casio fx-82MS,Calculators,Used,240,2026-08-05,Sold,Sana,2026-08-13,220
+263,Data Structures in C,Textbooks,New,380,2026-06-27,Available,Meera,,
+264,Study Table Lamp,Hostel Items,New,310,2026-06-17,Available,Aarav,,
+265,Earphones,Electronics,Used,220,2026-10-21,Sold,Sana,2026-11-01,220
+266,Electric Kettle,Hostel Items,New,580,2026-07-19,Sold,Rohan,2026-07-26,560
+267,Casio fx-991EX,Calculators,Used,420,2026-06-22,Available,Aditi,,
+268,Hero Sprint Cycle,Cycles,New,3510,2026-06-17,Sold,Neel,2026-07-04,3350
+269,Power Bank 10000mAh,Electronics,New,970,2026-06-09,Sold,Diya,2026-06-14,930
+270,Hero Sprint Cycle,Cycles,Good,2800,2026-06-08,Sold,Sana,2026-06-16,2700
+271,Casio fx-991EX,Calculators,New,830,2026-09-12,Available,Meera,,
+272,Earphones,Electronics,Used,270,2026-06-08,Available,Priya,,
+273,Casio fx-991EX,Calculators,Used,350,2026-06-09,Sold,Rohan,2026-06-15,340
+274,Casio fx-991EX,Calculators,Used,410,2026-11-17,Available,Meera,,
+275,Casio fx-991EX,Calculators,New,920,2026-08-21,Available,Neel,,
+276,Hero Sprint Cycle,Cycles,Good,3060,2026-08-09,Sold,Kavya,2026-08-22,3010
+277,Earphones,Electronics,Good,330,2026-10-20,Available,Sana,,
+278,Casio fx-82MS,Calculators,New,370,2026-06-14,Sold,Rohan,2026-06-23,340
+279,Power Bank 10000mAh,Electronics,Used,430,2026-08-26,Available,Sana,,
+280,Hercules Roadeo,Cycles,Used,2310,2026-09-09,Sold,Kavya,2026-09-27,2280
+281,Casio fx-991EX,Calculators,Good,480,2026-11-19,Available,Priya,,
+282,Hero Sprint Cycle,Cycles,Good,2890,2026-09-08,Sold,Arjun,2026-09-12,2690
+283,Cloth Drying Stand,Hostel Items,New,280,2026-07-09,Available,Arjun,,
+284,Study Table Lamp,Hostel Items,Good,240,2026-06-08,Sold,Priya,2026-06-22,230
+285,Casio fx-991EX,Calculators,New,910,2026-08-13,Available,Sana,,
+286,Earphones,Electronics,Used,270,2026-10-13,Available,Aditi,,
+287,Casio fx-991EX,Calculators,Used,350,2026-09-01,Available,Sana,,
+288,Hercules Roadeo,Cycles,Good,3190,2026-07-11,Available,Aditi,,
+289,Software Engineering,Textbooks,Good,280,2026-11-24,Available,Diya,,
+290,Study Table Lamp,Hostel Items,New,320,2026-06-30,Sold,Diya,2026-07-15,300
+291,Computer Networks,Textbooks,New,490,2026-11-06,Available,Arjun,,
+292,Earphones,Electronics,Good,340,2026-08-01,Available,Meera,,
+293,Cloth Drying Stand,Hostel Items,Good,210,2026-10-09,Available,Ishaan,,
+294,Electric Kettle,Hostel Items,Good,390,2026-10-13,Available,Vihaan,,
+295,Earphones,Electronics,Good,410,2026-06-25,Available,Ishaan,,
+296,Hercules Roadeo,Cycles,New,5150,2026-10-10,Available,Arjun,,
+297,Earphones,Electronics,New,540,2026-06-29,Sold,Neel,2026-07-13,510
+298,Power Bank 10000mAh,Electronics,New,950,2026-11-02,Available,Ishaan,,
+299,Casio fx-82MS,Calculators,Good,350,2026-06-28,Available,Rohan,,
+300,Data Structures in C,Textbooks,Good,270,2026-11-20,Sold,Diya,2026-11-24,260
+301,Wireless Mouse,Electronics,Good,270,2026-10-12,Available,Aditi,,
+302,Earphones,Electronics,Used,220,2026-07-13,Available,Neel,,
+303,Earphones,Electronics,Good,340,2026-08-22,Sold,Kavya,2026-09-08,330
+304,Wireless Mouse,Electronics,New,430,2026-09-14,Available,Neel,,
+305,Casio fx-991EX,Calculators,Good,510,2026-07-01,Available,Priya,,
+306,Cloth Drying Stand,Hostel Items,New,310,2026-09-24,Available,Neel,,
+307,Statistics for Data Science,Textbooks,New,410,2026-09-25,Sold,Kavya,2026-10-06,400
+308,Operating System Concepts,Textbooks,Used,240,2026-10-17,Available,Rohan,,
+309,Cloth Drying Stand,Hostel Items,New,300,2026-11-21,Sold,Kavya,2026-11-22,290
+310,Hero Sprint Cycle,Cycles,New,3720,2026-10-16,Available,Aarav,,
+311,Database Management Systems,Textbooks,New,420,2026-08-16,Available,Ishaan,,
+312,Wireless Mouse,Electronics,Used,220,2026-10-30,Available,Kavya,,
+313,Discrete Mathematics,Textbooks,New,290,2026-08-24,Available,Meera,,
+314,Study Table Lamp,Hostel Items,Good,240,2026-10-14,Available,Arjun,,
+315,Casio fx-82MS,Calculators,Used,220,2026-06-03,Available,Ishaan,,
+316,Computer Networks,Textbooks,New,490,2026-06-02,Available,Meera,,
+317,Database Management Systems,Textbooks,Used,210,2026-10-11,Sold,Diya,2026-10-28,200
+318,Casio fx-991EX,Calculators,Used,320,2026-08-10,Sold,Meera,2026-08-26,300
+319,Hero Sprint Cycle,Cycles,New,4350,2026-05-31,Sold,Meera,2026-06-05,4050
+320,Power Bank 10000mAh,Electronics,New,790,2026-08-27,Available,Aarav,,
+321,Hero Sprint Cycle,Cycles,Used,1510,2026-09-24,Available,Rohan,,
+322,Operating System Concepts,Textbooks,Used,210,2026-10-27,Sold,Sana,2026-11-10,200
+323,Hercules Roadeo,Cycles,New,4850,2026-08-01,Available,Diya,,
+324,Python Programming,Textbooks,Used,160,2026-09-17,Available,Neel,,
+325,Casio fx-991EX,Calculators,Used,310,2026-08-27,Available,Arjun,,
+326,Software Engineering,Textbooks,New,570,2026-07-29,Sold,Aarav,2026-08-09,570
+327,Casio fx-82MS,Calculators,New,460,2026-11-16,Available,Meera,,
+328,Casio fx-82MS,Calculators,Good,330,2026-06-24,Sold,Arjun,2026-07-03,330
+329,Hercules Roadeo,Cycles,Used,1820,2026-08-15,Sold,Vihaan,2026-08-21,1710
+330,Hero Sprint Cycle,Cycles,New,3830,2026-06-05,Sold,Priya,2026-06-11,3610
+331,Statistics for Data Science,Textbooks,New,320,2026-06-28,Sold,Meera,2026-07-14,310
+332,Python Programming,Textbooks,New,430,2026-07-23,Sold,Meera,2026-08-04,430
+333,Power Bank 10000mAh,Electronics,New,780,2026-11-08,Sold,Diya,2026-11-12,770
+334,Operating System Concepts,Textbooks,New,400,2026-06-20,Sold,Diya,2026-07-03,390
+335,Data Structures in C,Textbooks,Good,210,2026-10-21,Available,Priya,,
+336,Study Table Lamp,Hostel Items,Good,220,2026-06-07,Available,Diya,,
+337,Casio fx-82MS,Calculators,Good,310,2026-06-14,Available,Meera,,
+338,Computer Networks,Textbooks,New,460,2026-08-25,Available,Priya,,
+339,Bucket and Mug Set,Hostel Items,Good,100,2026-07-22,Sold,Rohan,2026-08-06,90
+340,Hero Sprint Cycle,Cycles,Used,1710,2026-10-31,Available,Priya,,
+341,Discrete Mathematics,Textbooks,New,370,2026-06-07,Available,Diya,,
+342,Hero Sprint Cycle,Cycles,Used,2090,2026-07-27,Available,Ishaan,,
+343,Hercules Roadeo,Cycles,New,4160,2026-07-28,Sold,Priya,2026-08-01,3830
+344,Hero Sprint Cycle,Cycles,Used,2110,2026-10-15,Sold,Neel,2026-10-28,2090
+345,Cloth Drying Stand,Hostel Items,Good,220,2026-07-08,Available,Neel,,
+346,Electric Kettle,Hostel Items,New,590,2026-09-14,Available,Neel,,
+347,Wireless Mouse,Electronics,New,460,2026-10-29,Available,Neel,,
+348,Hero Sprint Cycle,Cycles,New,4220,2026-08-07,Available,Arjun,,
+349,Wireless Mouse,Electronics,Good,280,2026-10-25,Sold,Diya,2026-11-08,270
+350,Casio fx-991EX,Calculators,New,680,2026-10-09,Sold,Vihaan,2026-10-20,630
+351,Casio fx-991EX,Calculators,New,680,2026-11-18,Available,Diya,,
+352,Earphones,Electronics,New,530,2026-07-16,Sold,Rohan,2026-08-03,500
+353,Power Bank 10000mAh,Electronics,Used,350,2026-09-08,Available,Priya,,
+354,Cloth Drying Stand,Hostel Items,New,330,2026-09-15,Available,Ishaan,,
+355,Cloth Drying Stand,Hostel Items,Good,220,2026-06-18,Available,Meera,,
+356,Hero Sprint Cycle,Cycles,Good,2720,2026-07-29,Sold,Aditi,2026-08-04,2500
+357,Hercules Roadeo,Cycles,New,5150,2026-07-14,Available,Priya,,
+358,Casio fx-82MS,Calculators,Good,330,2026-10-05,Available,Rohan,,
+359,Statistics for Data Science,Textbooks,New,420,2026-08-03,Sold,Meera,2026-08-15,410
+360,Casio fx-82MS,Calculators,Used,220,2026-07-20,Available,Diya,,
+361,Electric Kettle,Hostel Items,Good,370,2026-07-25,Sold,Meera,2026-08-07,350
+362,Python Programming,Textbooks,Good,230,2026-10-16,Available,Meera,,
+363,Electric Kettle,Hostel Items,New,580,2026-09-27,Sold,Rohan,2026-09-28,580
+364,Power Bank 10000mAh,Electronics,Used,340,2026-11-10,Available,Sana,,
+365,Hero Sprint Cycle,Cycles,New,4730,2026-08-14,Available,Priya,,
+366,Casio fx-82MS,Calculators,Used,220,2026-07-16,Available,Meera,,
+367,Statistics for Data Science,Textbooks,Good,270,2026-10-13,Available,Ishaan,,
+368,Electric Kettle,Hostel Items,Good,400,2026-11-07,Available,Diya,,
+369,Casio fx-991EX,Calculators,Used,390,2026-08-02,Available,Neel,,
+370,Casio fx-991EX,Calculators,New,900,2026-10-25,Sold,Arjun,2026-11-11,850
+371,Statistics for Data Science,Textbooks,Used,140,2026-08-27,Available,Ishaan,,
+372,Earphones,Electronics,New,500,2026-08-05,Sold,Ishaan,2026-08-12,490
+373,Discrete Mathematics,Textbooks,New,360,2026-08-23,Available,Vihaan,,
+374,Power Bank 10000mAh,Electronics,Used,400,2026-11-01,Available,Ishaan,,
+375,Hercules Roadeo,Cycles,Good,3870,2026-07-29,Sold,Neel,2026-08-04,3760
+376,Electric Kettle,Hostel Items,Good,310,2026-06-29,Available,Kavya,,
+377,Hercules Roadeo,Cycles,Used,2480,2026-06-07,Available,Aarav,,
+378,Hero Sprint Cycle,Cycles,Good,3020,2026-07-07,Sold,Aarav,2026-07-10,2990
+379,Cloth Drying Stand,Hostel Items,Good,220,2026-10-12,Available,Arjun,,
+380,Cloth Drying Stand,Hostel Items,Good,210,2026-08-31,Available,Kavya,,
+381,Casio fx-82MS,Calculators,New,400,2026-07-18,Sold,Ishaan,2026-07-29,380
+382,Hero Sprint Cycle,Cycles,New,3890,2026-10-02,Sold,Kavya,2026-10-17,3860
+383,Computer Networks,Textbooks,Used,160,2026-08-22,Available,Ishaan,,
+384,Casio fx-82MS,Calculators,New,520,2026-08-19,Available,Ishaan,,
+385,Wireless Mouse,Electronics,Good,350,2026-06-28,Available,Ishaan,,
+386,Hero Sprint Cycle,Cycles,New,3620,2026-09-03,Available,Vihaan,,
+387,Casio fx-82MS,Calculators,Good,350,2026-09-03,Sold,Kavya,2026-09-20,350
+388,Bucket and Mug Set,Hostel Items,Used,70,2026-06-20,Sold,Sana,2026-06-21,70
+389,Hero Sprint Cycle,Cycles,Good,3150,2026-07-20,Sold,Vihaan,2026-07-24,3040
+390,Cloth Drying Stand,Hostel Items,Good,250,2026-07-19,Available,Arjun,,
+391,Casio fx-991EX,Calculators,Good,450,2026-09-16,Available,Meera,,
+392,Hercules Roadeo,Cycles,Good,2990,2026-07-29,Available,Aarav,,
+393,Cloth Drying Stand,Hostel Items,Good,220,2026-06-11,Available,Aarav,,
+394,Hero Sprint Cycle,Cycles,Used,2080,2026-09-10,Available,Ishaan,,
+395,Power Bank 10000mAh,Electronics,New,760,2026-09-01,Available,Ishaan,,
+396,Casio fx-82MS,Calculators,Used,190,2026-06-09,Sold,Arjun,2026-06-13,180
+397,Power Bank 10000mAh,Electronics,Good,530,2026-10-08,Available,Diya,,
+398,Electric Kettle,Hostel Items,New,510,2026-08-29,Available,Vihaan,,
+399,Power Bank 10000mAh,Electronics,Good,500,2026-11-10,Sold,Priya,2026-11-13,460
+400,Earphones,Electronics,New,500,2026-07-04,Available,Neel,,
+401,Power Bank 10000mAh,Electronics,New,950,2026-08-11,Sold,Ishaan,2026-08-25,900
+402,Study Table Lamp,Hostel Items,New,370,2026-10-20,Sold,Sana,2026-10-24,360
+403,Study Table Lamp,Hostel Items,New,420,2026-06-24,Sold,Aarav,2026-07-11,390
+404,Hercules Roadeo,Cycles,New,4220,2026-11-11,Available,Kavya,,
+405,Bucket and Mug Set,Hostel Items,Used,50,2026-08-07,Available,Aditi,,
+406,Wireless Mouse,Electronics,Used,230,2026-07-01,Available,Vihaan,,
+407,Discrete Mathematics,Textbooks,Good,240,2026-07-15,Sold,Vihaan,2026-07-26,230
+408,Casio fx-82MS,Calculators,Good,250,2026-08-15,Sold,Ishaan,2026-08-20,250
+409,Hero Sprint Cycle,Cycles,New,3320,2026-08-26,Sold,Meera,2026-08-29,3070
+410,Casio fx-991EX,Calculators,Used,360,2026-07-15,Sold,Meera,2026-07-29,340
+411,Computer Networks,Textbooks,New,460,2026-07-29,Sold,Ishaan,2026-08-02,430
+412,Casio fx-82MS,Calculators,Used,170,2026-08-30,Sold,Aarav,2026-08-31,160
+413,Casio fx-82MS,Calculators,Used,200,2026-10-01,Available,Arjun,,
+414,Hero Sprint Cycle,Cycles,Good,2810,2026-07-01,Sold,Neel,2026-07-04,2780
+415,Computer Networks,Textbooks,Used,220,2026-07-04,Available,Neel,,
+416,Casio fx-82MS,Calculators,Good,280,2026-11-09,Sold,Diya,2026-11-10,280
+417,Cloth Drying Stand,Hostel Items,New,280,2026-07-02,Available,Aditi,,
+418,Wireless Mouse,Electronics,Good,250,2026-05-29,Sold,Vihaan,2026-06-05,230
+419,Hercules Roadeo,Cycles,Used,2480,2026-11-24,Sold,Meera,2026-11-24,2410
+420,Wireless Mouse,Electronics,Good,300,2026-10-28,Available,Ishaan,,
+421,Hero Sprint Cycle,Cycles,Used,1940,2026-08-09,Sold,Aditi,2026-08-10,1800
+422,Casio fx-82MS,Calculators,Used,220,2026-06-10,Sold,Neel,2026-06-12,220
+423,Hercules Roadeo,Cycles,Good,3520,2026-10-15,Available,Vihaan,,
+424,Hero Sprint Cycle,Cycles,Good,2630,2026-07-15,Available,Vihaan,,
+425,Hero Sprint Cycle,Cycles,Used,2050,2026-10-17,Available,Kavya,,
+426,Power Bank 10000mAh,Electronics,Good,510,2026-09-27,Sold,Vihaan,2026-09-29,490
+427,Study Table Lamp,Hostel Items,Used,160,2026-10-15,Available,Neel,,
+428,Casio fx-82MS,Calculators,Good,300,2026-11-23,Sold,Vihaan,2026-11-24,280
+429,Casio fx-991EX,Calculators,Used,380,2026-08-18,Sold,Sana,2026-09-02,370
+430,Hero Sprint Cycle,Cycles,Good,2480,2026-09-22,Sold,Aarav,2026-10-05,2380
+431,Hero Sprint Cycle,Cycles,New,3570,2026-09-26,Sold,Sana,2026-09-29,3520
+432,Electric Kettle,Hostel Items,New,460,2026-07-25,Available,Neel,,
+433,Wireless Mouse,Electronics,Used,220,2026-11-15,Available,Aarav,,
+434,Study Table Lamp,Hostel Items,Good,270,2026-06-16,Available,Kavya,,
+435,Casio fx-82MS,Calculators,Good,340,2026-11-15,Available,Neel,,
+436,Bucket and Mug Set,Hostel Items,Good,90,2026-08-28,Available,Aditi,,
+437,Earphones,Electronics,New,500,2026-07-16,Available,Aarav,,
+438,Casio fx-82MS,Calculators,New,500,2026-08-18,Sold,Ishaan,2026-09-04,480
+439,Casio fx-991EX,Calculators,Used,300,2026-09-01,Sold,Neel,2026-09-08,280
+440,Discrete Mathematics,Textbooks,New,390,2026-08-25,Available,Ishaan,,
+441,Earphones,Electronics,Good,390,2026-07-18,Available,Ishaan,,
+442,Hero Sprint Cycle,Cycles,Good,2370,2026-11-05,Available,Ishaan,,
+443,Earphones,Electronics,Good,380,2026-11-21,Available,Aditi,,
+444,Data Structures in C,Textbooks,Used,160,2026-07-30,Available,Rohan,,
+445,Hercules Roadeo,Cycles,Used,1900,2026-06-04,Available,Diya,,
+446,Wireless Mouse,Electronics,New,520,2026-11-23,Sold,Vihaan,2026-11-24,500
+447,Operating System Concepts,Textbooks,Good,290,2026-11-13,Sold,Diya,2026-11-24,280
+448,Software Engineering,Textbooks,Used,260,2026-07-13,Available,Meera,,
+449,Earphones,Electronics,New,620,2026-11-03,Sold,Vihaan,2026-11-16,580
+450,Wireless Mouse,Electronics,Used,210,2026-08-12,Available,Meera,,
+451,Discrete Mathematics,Textbooks,New,320,2026-09-03,Sold,Aarav,2026-09-19,300
+452,Hero Sprint Cycle,Cycles,New,3910,2026-10-10,Sold,Vihaan,2026-10-13,3720
+453,Earphones,Electronics,New,460,2026-06-19,Available,Priya,,
+454,Casio fx-991EX,Calculators,Good,450,2026-06-08,Available,Aditi,,
+455,Wireless Mouse,Electronics,Good,330,2026-07-06,Available,Aarav,,
+456,Study Table Lamp,Hostel Items,Used,160,2026-11-18,Available,Meera,,
+457,Hercules Roadeo,Cycles,Good,3560,2026-07-02,Sold,Vihaan,2026-07-09,3280
+458,Database Management Systems,Textbooks,New,460,2026-11-15,Sold,Aarav,2026-11-22,430
+459,Casio fx-991EX,Calculators,Used,390,2026-10-27,Sold,Aarav,2026-11-03,390
+460,Power Bank 10000mAh,Electronics,Used,410,2026-07-28,Available,Priya,,
+461,Statistics for Data Science,Textbooks,New,410,2026-09-05,Available,Aarav,,
+462,Casio fx-82MS,Calculators,New,420,2026-10-21,Available,Sana,,
+463,Hero Sprint Cycle,Cycles,New,3710,2026-10-28,Sold,Meera,2026-11-03,3460
+464,Cloth Drying Stand,Hostel Items,Used,120,2026-09-29,Available,Meera,,
+465,Hero Sprint Cycle,Cycles,Good,2480,2026-10-31,Sold,Kavya,2026-11-10,2390
+466,Cloth Drying Stand,Hostel Items,Good,230,2026-07-14,Available,Arjun,,
+467,Casio fx-991EX,Calculators,Good,540,2026-11-15,Sold,Neel,2026-11-24,540
+468,Casio fx-991EX,Calculators,New,790,2026-10-14,Available,Neel,,
+469,Earphones,Electronics,Used,220,2026-07-18,Sold,Aditi,2026-08-01,220
+470,Data Structures in C,Textbooks,Used,150,2026-11-20,Available,Neel,,
+471,Wireless Mouse,Electronics,Good,300,2026-11-11,Sold,Priya,2026-11-24,290
+472,Electric Kettle,Hostel Items,New,520,2026-09-24,Sold,Ishaan,2026-09-25,520
+473,Software Engineering,Textbooks,Good,340,2026-09-09,Available,Arjun,,
+474,Hero Sprint Cycle,Cycles,Used,1670,2026-07-22,Sold,Kavya,2026-07-28,1580
+475,Casio fx-82MS,Calculators,Good,310,2026-09-28,Available,Aditi,,
+476,Hero Sprint Cycle,Cycles,New,4130,2026-08-15,Available,Priya,,
+477,Wireless Mouse,Electronics,New,390,2026-06-22,Available,Aditi,,
+478,Computer Networks,Textbooks,New,460,2026-08-28,Available,Neel,,
+479,Statistics for Data Science,Textbooks,Good,270,2026-09-13,Available,Rohan,,
+480,Casio fx-82MS,Calculators,Good,250,2026-10-05,Available,Rohan,,
+481,Hercules Roadeo,Cycles,Used,1890,2026-07-25,Available,Priya,,
+482,Earphones,Electronics,Used,250,2026-09-23,Sold,Neel,2026-09-28,250
+483,Casio fx-82MS,Calculators,Good,310,2026-10-20,Available,Arjun,,
+484,Casio fx-82MS,Calculators,Good,350,2026-07-18,Available,Priya,,
+485,Power Bank 10000mAh,Electronics,New,940,2026-05-28,Available,Kavya,,
+486,Python Programming,Textbooks,Good,270,2026-10-21,Sold,Priya,2026-11-07,260
+487,Hero Sprint Cycle,Cycles,New,3710,2026-09-11,Available,Kavya,,
+488,Hercules Roadeo,Cycles,Good,3410,2026-09-25,Sold,Sana,2026-09-29,3270
+489,Power Bank 10000mAh,Electronics,Good,640,2026-09-19,Sold,Priya,2026-10-05,610
+490,Electric Kettle,Hostel Items,Good,370,2026-08-09,Sold,Rohan,2026-08-24,360
+491,Casio fx-991EX,Calculators,Used,400,2026-10-08,Sold,Neel,2026-10-10,380
+492,Power Bank 10000mAh,Electronics,Good,600,2026-10-23,Available,Arjun,,
+493,Casio fx-82MS,Calculators,New,470,2026-10-18,Sold,Aditi,2026-11-01,440
+494,Casio fx-991EX,Calculators,New,690,2026-06-13,Available,Vihaan,,
+495,Discrete Mathematics,Textbooks,Good,260,2026-10-24,Available,Diya,,
+496,Hercules Roadeo,Cycles,New,4570,2026-09-06,Sold,Aarav,2026-09-17,4530
+497,Operating System Concepts,Textbooks,Good,290,2026-07-07,Sold,Arjun,2026-07-14,280
+498,Cloth Drying Stand,Hostel Items,Good,230,2026-09-19,Sold,Meera,2026-09-23,210
+499,Casio fx-991EX,Calculators,New,830,2026-11-09,Available,Meera,,
+500,Hercules Roadeo,Cycles,Used,2450,2026-07-04,Available,Neel,,
+501,Study Table Lamp,Hostel Items,New,380,2026-10-01,Sold,Kavya,2026-10-10,350
+502,Earphones,Electronics,Used,230,2026-09-10,Sold,Aditi,2026-09-26,210
+503,Electric Kettle,Hostel Items,Good,380,2026-10-12,Available,Diya,,
+504,Data Structures in C,Textbooks,New,390,2026-07-24,Available,Meera,,
+505,Hero Sprint Cycle,Cycles,New,4270,2026-06-02,Sold,Arjun,2026-06-08,3960
+506,Wireless Mouse,Electronics,New,520,2026-11-02,Available,Rohan,,
+507,Hercules Roadeo,Cycles,Used,1840,2026-11-12,Available,Meera,,
+508,Operating System Concepts,Textbooks,Used,210,2026-09-19,Available,Arjun,,
+509,Earphones,Electronics,Used,240,2026-10-16,Sold,Neel,2026-10-31,230
+510,Wireless Mouse,Electronics,Good,310,2026-06-28,Sold,Aarav,2026-07-12,310
+511,Earphones,Electronics,Used,250,2026-10-11,Sold,Arjun,2026-10-16,240
+512,Casio fx-82MS,Calculators,Used,180,2026-06-04,Sold,Kavya,2026-06-17,170
+513,Cloth Drying Stand,Hostel Items,Good,220,2026-06-10,Available,Diya,,
+514,Software Engineering,Textbooks,Used,220,2026-07-09,Available,Neel,,
+515,Hero Sprint Cycle,Cycles,New,3680,2026-10-09,Sold,Sana,2026-10-23,3400
+516,Hero Sprint Cycle,Cycles,Good,2790,2026-07-14,Sold,Vihaan,2026-07-22,2580
+517,Hercules Roadeo,Cycles,Good,3140,2026-09-02,Available,Arjun,,
+518,Hero Sprint Cycle,Cycles,Used,1500,2026-08-09,Sold,Rohan,2026-08-11,1440
+519,Casio fx-991EX,Calculators,New,810,2026-08-10,Available,Rohan,,
+520,Computer Networks,Textbooks,Used,200,2026-09-03,Available,Rohan,,
+521,Study Table Lamp,Hostel Items,Used,170,2026-10-10,Available,Ishaan,,
+522,Hercules Roadeo,Cycles,Good,3200,2026-09-01,Sold,Rohan,2026-09-03,3040
+523,Casio fx-991EX,Calculators,Good,480,2026-07-25,Sold,Kavya,2026-08-04,470
+524,Discrete Mathematics,Textbooks,Good,250,2026-06-29,Sold,Rohan,2026-07-03,240
+525,Data Structures in C,Textbooks,Used,140,2026-09-10,Available,Diya,,
+526,Hercules Roadeo,Cycles,New,4770,2026-05-31,Sold,Neel,2026-06-05,4460
+527,Wireless Mouse,Electronics,New,400,2026-06-26,Available,Meera,,
+528,Computer Networks,Textbooks,Good,240,2026-06-05,Available,Aditi,,
+529,Cloth Drying Stand,Hostel Items,Good,200,2026-07-20,Available,Ishaan,,
+530,Wireless Mouse,Electronics,Used,210,2026-10-14,Sold,Vihaan,2026-10-22,210
+531,Hero Sprint Cycle,Cycles,New,3550,2026-11-01,Sold,Aditi,2026-11-08,3420
+532,Wireless Mouse,Electronics,Good,340,2026-07-19,Available,Vihaan,,
+533,Power Bank 10000mAh,Electronics,New,960,2026-10-23,Available,Diya,,
+534,Wireless Mouse,Electronics,Good,320,2026-06-26,Available,Arjun,,
+535,Hero Sprint Cycle,Cycles,Used,2070,2026-06-17,Available,Kavya,,
+536,Study Table Lamp,Hostel Items,Good,280,2026-10-07,Sold,Aarav,2026-10-19,260
+537,Hero Sprint Cycle,Cycles,Good,2940,2026-07-14,Sold,Arjun,2026-07-24,2920
+538,Casio fx-991EX,Calculators,Good,560,2026-09-28,Sold,Aditi,2026-10-04,520
+539,Hercules Roadeo,Cycles,Good,3020,2026-08-15,Sold,Ishaan,2026-08-17,2970
+540,Wireless Mouse,Electronics,Good,300,2026-08-07,Available,Meera,,
+541,Casio fx-991EX,Calculators,Good,630,2026-06-16,Sold,Priya,2026-06-30,580
+542,Electric Kettle,Hostel Items,Used,200,2026-06-24,Available,Aditi,,
+543,Hercules Roadeo,Cycles,Used,2490,2026-08-17,Sold,Meera,2026-08-19,2320
+544,Software Engineering,Textbooks,Good,320,2026-08-21,Available,Neel,,
+545,Bucket and Mug Set,Hostel Items,Used,60,2026-11-19,Available,Vihaan,,
+546,Study Table Lamp,Hostel Items,Good,230,2026-11-18,Available,Kavya,,
+547,Hercules Roadeo,Cycles,Good,3360,2026-10-31,Available,Ishaan,,
+548,Database Management Systems,Textbooks,Good,320,2026-09-18,Sold,Aarav,2026-10-05,300
+549,Power Bank 10000mAh,Electronics,Good,670,2026-10-09,Available,Neel,,
+550,Study Table Lamp,Hostel Items,Good,270,2026-10-03,Sold,Neel,2026-10-05,250
+551,Power Bank 10000mAh,Electronics,Good,510,2026-06-12,Available,Sana,,
+552,Hercules Roadeo,Cycles,Used,1880,2026-06-18,Sold,Neel,2026-06-24,1880
+553,Earphones,Electronics,New,470,2026-10-16,Sold,Priya,2026-10-22,440
+554,Hercules Roadeo,Cycles,New,4120,2026-08-22,Sold,Vihaan,2026-09-05,3890
+555,Hercules Roadeo,Cycles,Used,2580,2026-10-25,Sold,Meera,2026-11-01,2470
+556,Wireless Mouse,Electronics,Good,250,2026-10-30,Sold,Arjun,2026-11-14,240
+557,Casio fx-82MS,Calculators,New,520,2026-10-27,Sold,Aarav,2026-10-30,500
+558,Casio fx-82MS,Calculators,Good,300,2026-11-11,Sold,Aarav,2026-11-24,280
+559,Bucket and Mug Set,Hostel Items,New,150,2026-07-18,Available,Vihaan,,
+560,Hero Sprint Cycle,Cycles,Good,2810,2026-06-19,Available,Neel,,
+561,Discrete Mathematics,Textbooks,Used,170,2026-10-30,Available,Neel,,
+562,Casio fx-991EX,Calculators,New,730,2026-11-08,Sold,Priya,2026-11-16,730
+563,Earphones,Electronics,New,600,2026-10-18,Available,Meera,,
+564,Statistics for Data Science,Textbooks,New,330,2026-11-21,Available,Sana,,
+565,Cloth Drying Stand,Hostel Items,New,300,2026-11-19,Available,Arjun,,
+566,Wireless Mouse,Electronics,Good,330,2026-11-22,Available,Neel,,
+567,Casio fx-82MS,Calculators,Used,220,2026-11-11,Available,Arjun,,
+568,Casio fx-991EX,Calculators,New,680,2026-08-25,Available,Priya,,
+569,Casio fx-991EX,Calculators,Good,490,2026-10-09,Sold,Vihaan,2026-10-17,460
+570,Bucket and Mug Set,Hostel Items,New,130,2026-08-31,Sold,Kavya,2026-09-05,120
+571,Hero Sprint Cycle,Cycles,Used,1720,2026-10-18,Available,Meera,,
+572,Earphones,Electronics,New,500,2026-08-01,Available,Vihaan,,
+573,Hero Sprint Cycle,Cycles,New,4610,2026-10-07,Sold,Arjun,2026-10-16,4420
+574,Discrete Mathematics,Textbooks,Good,270,2026-06-03,Available,Diya,,
+575,Earphones,Electronics,Used,220,2026-08-29,Sold,Vihaan,2026-09-09,200
+576,Statistics for Data Science,Textbooks,Used,180,2026-06-06,Available,Aarav,,
+577,Casio fx-82MS,Calculators,Good,270,2026-09-29,Sold,Priya,2026-10-17,260
+578,Earphones,Electronics,Used,240,2026-10-31,Available,Priya,,
+579,Data Structures in C,Textbooks,Good,200,2026-06-27,Sold,Rohan,2026-07-03,190
+580,Bucket and Mug Set,Hostel Items,Used,50,2026-07-03,Available,Ishaan,,
+581,Computer Networks,Textbooks,Used,210,2026-08-03,Available,Neel,,
+582,Power Bank 10000mAh,Electronics,New,800,2026-07-24,Available,Aarav,,
+583,Hercules Roadeo,Cycles,New,4690,2026-09-04,Available,Arjun,,
+584,Power Bank 10000mAh,Electronics,New,950,2026-11-07,Sold,Aditi,2026-11-11,930
+585,Casio fx-82MS,Calculators,Used,200,2026-08-28,Sold,Neel,2026-09-09,200
+586,Cloth Drying Stand,Hostel Items,Good,210,2026-09-09,Sold,Ishaan,2026-09-10,200
+587,Casio fx-991EX,Calculators,New,680,2026-09-03,Available,Vihaan,,
+588,Statistics for Data Science,Textbooks,Good,290,2026-08-25,Sold,Sana,2026-09-01,270
+589,Hero Sprint Cycle,Cycles,Used,1920,2026-08-30,Available,Sana,,
+590,Hero Sprint Cycle,Cycles,New,3530,2026-06-15,Sold,Rohan,2026-06-18,3500
+591,Hercules Roadeo,Cycles,Good,3340,2026-06-28,Sold,Meera,2026-07-03,3210
+592,Casio fx-82MS,Calculators,New,400,2026-11-06,Sold,Vihaan,2026-11-23,390
+593,Study Table Lamp,Hostel Items,Used,140,2026-11-10,Sold,Aditi,2026-11-14,140
+594,Casio fx-991EX,Calculators,Used,340,2026-07-26,Available,Rohan,,
+595,Electric Kettle,Hostel Items,Good,350,2026-08-03,Available,Aarav,,
+596,Casio fx-991EX,Calculators,New,930,2026-11-24,Sold,Rohan,2026-11-24,860
+597,Casio fx-82MS,Calculators,Used,200,2026-06-14,Sold,Vihaan,2026-06-15,190
+598,Computer Networks,Textbooks,Used,170,2026-10-11,Available,Rohan,,
+599,Casio fx-82MS,Calculators,Good,280,2026-08-03,Sold,Arjun,2026-08-18,280
+600,Database Management Systems,Textbooks,Used,220,2026-11-03,Available,Diya,,
